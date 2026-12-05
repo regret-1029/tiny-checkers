@@ -1,6 +1,6 @@
 import json as J,os,urllib.request as U
 V=os.environ["MAKEFUN_ENV_URL"]
-F="abcdefgh";M=10000;N=12000;K=175;T={};k=[0]*258;u=[0]*129;n=a=L=0;fi=lambda q:((q&3)<<1)|((q>>2)&1);qy=lambda x:x[0]
+F="abcdefgh";M=10000;N=15000;K=175;T={};k=[0]*258;u=[0]*129;n=a=L=0;fi=lambda q:((q&3)<<1)|((q>>2)&1);qy=lambda x:x[0]
 S_=[];A=[0,2,5,9,14,20,28,0];MP=[];KP=[]
 for q in range(32):
  r,f=q>>2,fi(q);m=A[r]
